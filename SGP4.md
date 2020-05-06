@@ -29,16 +29,16 @@ SGP4 is a simplified general perturbations model. It applies to near earth objec
 It is used to calculate orbital state vectors of satellites and space debris.
 ### How do we calculate this SGP4-thing?
 #### At creation of a `TLEData` object, we do some first calculations:
-*See [CONSTANTS.md](CONSTANTS.md#static-fields) for more info on the Constants referenced below*
+*See [CONSTANTS.md](Constants.md#static-fields) for more info on the Constants referenced below*
 
 Variable name | Value
 ------------- | -----
-α<sub>1</sub> | ![equation](Formulas/alpha1.png)
-δ<sub>1</sub> | ![equation](Formulas/delta1.png)
-α<sub>0</sub> | ![equation](Formulas/alpha0.png)
-δ<sub>0</sub> | ![equation](Formulas/delta0.png)
-n"<sub>0</sub> | ![equation](Formulas/nd20.png)
-α"<sub>0</sub> | ![equation](Formulas/alphad20.png)
+α<sub>1</sub> | ![equation](images/alpha1.png)
+δ<sub>1</sub> | ![equation](images/delta1.png)
+α<sub>0</sub> | ![equation](images/alpha0.png)
+δ<sub>0</sub> | ![equation](images/delta0.png)
+n"<sub>0</sub> | ![equation](images/nd20.png)
+α"<sub>0</sub> | ![equation](images/alphad20.png)
 
 #### When the `sgp4(time)`-method is called:
 *Here we calculate the rest of the algorithm with the desired time parameter*
