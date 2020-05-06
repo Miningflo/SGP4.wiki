@@ -3,12 +3,12 @@
 * `TLEData.constructor(tle-string)`
   * Creates `TLEData` object with TLE string
   * The constructor takes a String with exactly one (1) TLE, a.k.a 1 satellite
-  * The constructor extracts data from the TLE [(What is TLE?)](SGP4.md#what-is-tle)
+  * The constructor extracts data from the TLE [(What is TLE?)](SGP4#what-is-tle)
   * The constructor does a first set of SGP4 calculations that are the same every time
 * `TLEData.sgp4(t)`
   * Returns object like `{pos: a, speed: b}`
-  * [What is SGP4?](SGP4.md#what-is-sgp4)
-  * [How do we calculate SGP4?](SGP4.md#how-do-we-calculate-this-sgp4-thing)
+  * [What is SGP4?](SGP4#what-is-sgp4)
+  * [How do we calculate SGP4?](SGP4#how-do-we-calculate-this-sgp4-thing)
 #### Fields of `TLEData` object:
 *Extracted Fields from TLE string*
 
@@ -42,4 +42,4 @@ Variable name | Meaning | Units | Example | type
 ------------- | ------- | :-----: | -------: | :---:
 jdsatepoch | Days since `01 JAN 4713 BC 12 UTC` | Days | 2458970 | `int`
 
-#### [Read more](SGP4.md) about SGP4
+#### [Read more](SGP4) about SGP4
