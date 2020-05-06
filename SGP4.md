@@ -29,7 +29,7 @@ SGP4 is a simplified general perturbations model. It applies to near earth objec
 It is used to calculate orbital state vectors of satellites and space debris.
 ### How do we calculate this SGP4-thing?
 #### At creation of a `TLEData` object, we do some first calculations:
-*See [Constants](Constants.md#static-fields) for more info on the Constants referenced below*
+*See [Constants](./Constants.md#static-fields) for more info on the Constants referenced below*
 
 Variable name | Value
 ------------- | -----
