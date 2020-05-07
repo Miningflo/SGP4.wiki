@@ -16,7 +16,7 @@
 
 Variable name | Meaning | Units | Example | type
 ------------- | ------- | :-----: | -------: | :---:
-**Line 0** |
+**Line 0** | *(defaults to UNKNOWN)*
 satname | Name of Satellite | - | "NOAA 15" | `string`
 **Line 1** |
 satnum | Satellite Number | - | 25338 | `int`
