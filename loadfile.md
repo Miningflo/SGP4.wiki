@@ -1,6 +1,6 @@
 ### loadfile
 #### What it does:
-It simply returns the contents of a file as Promise<string>
+It simply returns the contents of a file as Promise\<string\>
 #### How to use it:
 Simply call it like this:
 ```javascript
