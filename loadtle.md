@@ -7,7 +7,7 @@ Simply call it like this:
 with a [valid TLE-string](#tle-examples-all-valid)
 
 ### How it works:
-1. Strip all the empty lines from the given TLE-string
+1. Strip all the empty lines from the given TLE-string (`/\s*[\r\n]$/gm`)
 2. Split the file on newlines
 3. Iterate over every line, if the line starts with `2`, we have a full TLE
 4. Every time we have a full TLE, we parse it to [`TLEData`](TLEData)
