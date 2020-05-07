@@ -1,5 +1,4 @@
-### TLEData
-#### Methods of `TLEData` object:
+### Methods of `TLEData` object:
 * `TLEData.constructor(tle-line-array)`
   * Creates `TLEData` object with TLE array
   * The constructor takes an array with exactly one (1) TLE, a.k.a 1 satellite
@@ -10,7 +9,7 @@
   * Returns object like `{pos: a, speed: b}`
   * [What is SGP4?](SGP4#what-is-sgp4)
   * [How do we calculate SGP4?](SGP4#how-do-we-calculate-this-sgp4-thing)
-#### Fields of `TLEData` object:
+### Fields of `TLEData` object:
 *Extracted Fields from TLE string*
 
 ![TLE-example](https://spaceflight.nasa.gov/realdata/sightings/SSapplications/Post/JavaSSOP/SSOP_Help/2line.gif) *Retrieved 6 May 2020*
@@ -43,4 +42,4 @@ Variable name | Meaning | Units | Example | type
 ------------- | ------- | :-----: | -------: | :---:
 jdsatepoch | Days since `01 JAN 4713 BC 12 UTC` | Days | 2458970 | `int`
 
-#### [Read more](SGP4) about SGP4
+### [Read more](SGP4) about SGP4

@@ -1,4 +1,4 @@
-#### Static fields:
+### Static fields:
 *Symbol clarification, see [notes](#notes)*
 
 Variable name | Value | Description
@@ -7,7 +7,7 @@ g | 6.674 × 10<sup>-11</sup> | Newton's universal gravitational constant
 m | 5.9722 × 10<sup>24</sup> | The mass of the earth
 ke | sqrt(g * m) | -
 k2 | 5.413080 × 10<sup>-4</sup> | ½ × J<sub>2</sub> × α<sub>E</sub><sup>2</sup> 
-#### Static methods:
+### Static methods:
 * `Constants.jdep(year, days)`
   * Convert a year (YY) and a day (since `01 JAN`) to a Julian Date (number of total days since `01 JAN 4713 BC 12 UTC`)
 * `Constants.torad(x)`
@@ -22,7 +22,7 @@ k2 | 5.413080 × 10<sup>-4</sup> | ½ × J<sub>2</sub> × α<sub>E</sub><sup>2</
   * Check if a certain position is lit by the sun at a given time `true | false`
 * `Constants.parse(xxxx-n)`
   * Parse the `xxxx-n`-format given in TLE to `xxxx`<sup>`-n`</sup>
-#### Notes:
+### Notes:
 Symbol | Description
 :---: | ---
 J<sub>2</sub> | The second gravitational zonal harmonic of the Earth
