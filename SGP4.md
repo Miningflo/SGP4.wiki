@@ -39,3 +39,9 @@ It is used to calculate orbital state vectors of satellites and space debris.
 
 #### When the `sgp4(time)`-method is called:
 *Here we calculate the rest of the algorithm with the desired time parameter*
+* The secular effects of atmospheric drag and gravitation are included
+* Add the long-period periodic terms
+* Solve Kepler’s equation
+* Calculate preliminary quantities needed for short-period periodics
+* The short-period periodics are added to give the osculating quantities
+* Then unit orientation vectors are calculated
