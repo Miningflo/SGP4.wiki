@@ -1,6 +1,6 @@
 ### TLEData
 #### Methods of `TLEData` object:
-* `TLEData.constructor(tle-string)`
+* `TLEData.constructor(tle-line-array)`
   * Creates `TLEData` object with TLE string
   * The constructor takes a String with exactly one (1) TLE, a.k.a 1 satellite
   * The constructor extracts data from the TLE [(What is TLE?)](SGP4#what-is-tle)
