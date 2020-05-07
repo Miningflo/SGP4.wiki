@@ -41,5 +41,6 @@ revs | Revolution Number | - | 34697 | `int`
 Variable name | Meaning | Units | Example | type
 ------------- | ------- | :-----: | -------: | :---:
 jdsatepoch | Days since `01 JAN 4713 BC 12 UTC` | Days | 2458970 | `int`
+hp | Height of perigee | km | 804.3623023685559 | `float`
 
 ### [Read more](SGP4) about SGP4
