@@ -4,7 +4,7 @@
   * Creates `TLEData` object with TLE array
   * The constructor takes an array with exactly one (1) TLE, a.k.a 1 satellite
   * A TLE-array exists of 2 or 3 elements, if line `0` is missing, it defaults to `UNKNOWN`
-  * Requires a line starting with `1` and a line starting with `2` are obligated
+  * Requires a line starting with `1` and a line starting with `2`
   * The constructor extracts data from the TLE [(What is TLE?)](SGP4#what-is-tle)
   * The constructor does a first set of SGP4 calculations that are the same every time
 * `TLEData.sgp4(t)`
