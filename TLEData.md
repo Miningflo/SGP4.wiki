@@ -6,7 +6,7 @@
   * The constructor extracts data from the TLE [(What is TLE?)](SGP4#what-is-tle)
   * The constructor does a first set of SGP4 calculations that are the same every time
 * `TLEData.sgp4(t)`
-  * Returns object like `{pos: a, speed: b}`
+  * Returns object like `{pos: {x: a, y: b, z: c}}, velocity: {x: a, y: b, z: c}}`
   * [What is SGP4?](SGP4#what-is-sgp4)
   * [How do we calculate SGP4?](SGP4#how-do-we-calculate-this-sgp4-thing)
 ### Fields of `TLEData` object:

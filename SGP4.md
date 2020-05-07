@@ -1,5 +1,5 @@
 ### What is TLE?
-TLE is a **T**wo **L**ine **E**lement giving data that allows for the calculation of speed and position of a satellite
+TLE is a **T**wo **L**ine **E**lement giving data that allows for the calculation of velocity and position of a satellite
 at any given time.
 
 Parameter | Description
