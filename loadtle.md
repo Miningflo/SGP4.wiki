@@ -1,6 +1,6 @@
 ### loadtle
 #### What it does:
-The loadtle function parses a tle string into an array of multiple
+The loadtle function parses a [TLE](SGP4#what-is-tle)-string into an array of multiple
 [[TLEData]]-objects
 #### How to use it:
 Simply call it like this:
