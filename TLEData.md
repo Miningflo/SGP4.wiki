@@ -36,11 +36,4 @@ mo | Mean Anomaly | degrees | 296.9658 | `float`
 no | Mean Motion | orbits/day | 14.24899292 | `float`
 revs | Revolution Number | - | 34697 | `int`
 
-*Other (calculated) fields*
-
-Variable name | Meaning | Units | Example | type
-------------- | ------- | :-----: | -------: | :---:
-jdsatepoch | Days since `01 JAN 4713 BC 12 UTC` | Days | 2458970 | `int`
-hp | Height of perigee | km | 804.3623023685559 | `float`
-
 ### [Read more](SGP4) about SGP4
