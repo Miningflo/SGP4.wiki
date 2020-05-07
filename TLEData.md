@@ -17,24 +17,24 @@
 Variable name | Meaning | Units | Example | type
 ------------- | ------- | :-----: | -------: | :---:
 **Line 0** | *(defaults to UNKNOWN)*
-satname | Name of Satellite | - | "NOAA 15" | `string`
+satname | Name of Satellite | - | "NOAA 6" | `string`
 **Line 1** |
-satnum | Satellite Number | - | 25338 | `int`
+satnum | Satellite Number | - | 11416 | `int`
 classification | Classification (U/C/S) | - | "U" | `string`
-epochyear | Epoch Year | YY | 20 | `int`
-epochdays | Julian Date Fraction | Days | 121.15888698 | `float`
-ndot | Ballistic Coefficient | revs/day² | 5e-7 | `float`
+epochyear | Epoch Year | YY | 86 | `int`
+epochdays | Julian Date Fraction | Days | 50.28438588 | `float`
+ndot | Ballistic Coefficient | revs/day² | 0.0000014 | `float`
 nddot | Second Derivative of Mean Motion | revs/day³ | 0 | `float`
-bstar | Drag Term | radii<sup>-1</sup> | 3.9359 | `float`
-elem | Element Set Number | - | 999 | `int`
+bstar | Drag Term | radii<sup>-1</sup> | 6.7960 | `float`
+elem | Element Set Number | - | 529 | `int`
 **Line 2** |
-inclo | Inclination | degrees | 98.7214 | `float`
-nodeo | Right Ascension of the Ascending Node | degrees | 146.4452 | `float`
-ecco | Eccentricity | between 0 and 1 | 0.0011191 | `float`
-argpo | Argument of Perigee | degrees | 48.3965 | `float`
-mo | Mean Anomaly | degrees | 311.8172 | `float`
-no | Mean Motion | orbits/day | 14.25961394 | `float`
-revs | Revolution Number | - | 14235 | `int`
+inclo | Inclination | degrees | 98.5105 | `float`
+nodeo | Right Ascension of the Ascending Node | degrees | 69.3305 | `float`
+ecco | Eccentricity | between 0 and 1 | 0.0012788 | `float`
+argpo | Argument of Perigee | degrees | 63.2828 | `float`
+mo | Mean Anomaly | degrees | 296.9658 | `float`
+no | Mean Motion | orbits/day | 14.24899292 | `float`
+revs | Revolution Number | - | 34697 | `int`
 
 *Other (calculated) fields*
 
