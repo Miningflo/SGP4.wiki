@@ -1,20 +1,19 @@
-### loadtle
-#### What it does:
+### What it does:
 The loadtle function parses a [TLE](SGP4#what-is-tle)-string into an array of multiple
 [[TLEData]]-objects
-#### How to use it:
+### How to use it:
 Simply call it like this:
 `loadtle(tle-file-contents);`
-with a [valid TLE-string](#tle-examples)
+with a [valid TLE-string](#tle-examples-all-valid)
 
-#### How it works:
+### How it works:
 1. Strip all the empty lines from the given TLE-string
 2. Split the file on newlines
 3. Iterate over every line, if the line starts with `2`, we have a full TLE
 4. Every time we have a full TLE, we parse it to [`TLEData`](TLEData)
 5. Return an array of all parsed [`TLEData`](TLEData)-objects
 
-#### TLE-examples *(all valid)*:
+### TLE-examples *(all valid)*:
 *Regular TLE*
 ```text
 NOAA 15

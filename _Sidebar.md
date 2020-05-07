@@ -5,6 +5,5 @@
       * [[TLEData]]
     * Functions
       * [[loadtle]]
-      * [[loadfile]]
   * more info
     * [[SGP4]]
