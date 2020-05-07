@@ -1,6 +1,10 @@
 * [[Home]]
   * Code
-    * [[Constants]]
-    * [[TLEData]]
+    * Classes
+      * [[Constants]]
+      * [[TLEData]]
+    * Functions
+      * [[loadtle]]
+      * [[loadfile]]
   * more info
     * [[SGP4]]
