@@ -14,7 +14,7 @@ with a [valid TLE-string](#tle-examples)
 4. Every time we have a full TLE, we parse it to [`TLEData`](TLEData)
 5. Return an array of all parsed [`TLEData`](TLEData)-objects
 
-#### TLE-examples:
+#### TLE-examples *(all valid)*:
 *Regular TLE*
 ```text
 NOAA 15
