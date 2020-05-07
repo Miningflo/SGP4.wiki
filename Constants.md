@@ -21,9 +21,9 @@ k4 | 0.62098875 × 10<sup>-6</sup> | -
   * Convert an angle in radians to degrees
 * `Constants.getSolarPosition(date)`
   * Get the longitude and latitude of the sun on a given `Date()`
-* `Constants.getLonLat(coords)`
+* ~~`Constants.getLonLat(coords)`~~
   * Convert SGP4 coordinates in array `[lon, lat]`
-* `Constants.isLit(coords, date)`
+* ~~`Constants.isLit(coords, date)`~~
   * Check if a certain position is lit by the sun at a given time `true | false`
 * `Constants.parse(xxxx±n)`
   * Parse the `xxxx±n`-format given in TLE to `xxxx`<sup>`±n`</sup>
