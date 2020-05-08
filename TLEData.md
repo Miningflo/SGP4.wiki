@@ -9,6 +9,11 @@
   * Returns object like `{pos: {x: a, y: b, z: c}}, velocity: {x: a, y: b, z: c}}`
   * [What is SGP4?](SGP4#what-is-sgp4)
   * [How do we calculate SGP4?](SGP4#how-do-we-calculate-this-sgp4-thing)
+* `TLEData.getLonLat(date)`
+  * Return `[longtitude, latitude]` array from `sgp4` at `date`
+  * Requires date for magic (calculate vernal equinox)
+  * Call `this.sgp4(date).pos`
+  * Convert `x, y, z`-pos to `[lon, lat]`
 ### Fields of `TLEData` object:
 *Extracted Fields from TLE string*
 
