@@ -19,6 +19,10 @@ k4 | 0.62098875 × 10<sup>-6</sup> | -
   * Convert an angle in degrees to radians
 * `Constants.todeg(x)`
   * Convert an angle in radians to degrees
+* `Constants.sin(x)`
+  * Calculate sine of an angle in degrees
+* `Constants.cos(x)`
+  * Calculate cosine of an angle in degrees
 * `Constants.getSolarPosition(date)`
   * Get the longitude and latitude of the sun on a given `Date()`
 * ~~`Constants.isLit(coords, date)`~~
