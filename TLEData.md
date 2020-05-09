@@ -5,8 +5,8 @@
   * A TLE-array exists of 2 or 3 elements, if line `0` is missing, it defaults to `UNKNOWN`
   * The constructor extracts data from the TLE [(What is TLE?)](SGP4#what-is-tle)
   * The constructor does a first set of SGP4 calculations that are the same every time
-* `TLEData.sgp4(t)`
-  * Returns object like `{pos: {x: a, y: b, z: c}}, velocity: {x: a, y: b, z: c}}`
+* `TLEData.sgp4(date)`
+  * Returns object like `{pos: {x: a, y: b, z: c}}, velocity: {x: d, y: e, z: f}}`
   * [What is SGP4?](SGP4#what-is-sgp4)
   * [How do we calculate SGP4?](SGP4#how-do-we-calculate-this-sgp4-thing)
 * `TLEData.getLonLat(date)`
