@@ -30,7 +30,7 @@ epochyear | Epoch Year | YY | 86 | `int`
 epochdays | Julian Date Fraction | Days | 50.28438588 | `float`
 ndot | Ballistic Coefficient | revs/day² | 0.0000014 | `float`
 nddot | Second Derivative of Mean Motion | revs/day³ | 0 | `float`
-bstar | Drag Term | radii<sup>-1</sup> | 6.7960 | `float`
+bstar | Drag Term | radii<sup>-1</sup> | .000067960 | `float`
 elem | Element Set Number | - | 529 | `int`
 **Line 2** |
 inclo | Inclination | degrees | 98.5105 | `float`
