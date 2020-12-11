@@ -4,3 +4,4 @@
 * [Definition of Two-line Element Set Coordinate System](https://spaceflight.nasa.gov/realdata/sightings/SSapplications/Post/JavaSSOP/SSOP_Help/tle_def.html) *Retrieved 6 May 2020*
 * [RE: Perigee & Apogee Height](http://www.satobs.org/seesat/Dec-2002/0197.html) *Retrieved 7 May 2020*
 * [Conversion to Geodetic Coordinates](http://www.stltracker.com/resources/equations) *Retrieved 8 May 2020*
+* [Visually Observing Earth Satellites](https://www.celestrak.com/columns/v03n01/) *Retrieved 11 December 2020*
