@@ -5,3 +5,4 @@
 * [RE: Perigee & Apogee Height](http://www.satobs.org/seesat/Dec-2002/0197.html) *Retrieved 7 May 2020*
 * [Conversion to Geodetic Coordinates](http://www.stltracker.com/resources/equations) *Retrieved 8 May 2020*
 * [Visually Observing Earth Satellites](https://www.celestrak.com/columns/v03n01/) *Retrieved 11 December 2020*
+* [Position of the Sun](https://en.wikipedia.org/wiki/Position_of_the_Sun#Calculations) *Retrieved 11 December 2020*
